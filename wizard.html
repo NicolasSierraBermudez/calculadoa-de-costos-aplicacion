@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Wizard</title>
+
+    <link rel="stylesheet"
+          href="styles.css">
+
+</head>
+
+<body>
+
+<main class="wizard">
+
+<h2>Calculadora de Proyecto</h2>
+
+<!-- BARRA -->
+
+<div class="step-bar">
+
+    <div class="step-bar__progress"></div>
+
+</div>
+
+<form class="form">
+
+<!-- PASO 1 -->
+
+<section class="form__step">
+
+<h3>¿Qué plataforma necesitas?</h3>
+
+<div class="options">
+
+<label class="option">
+
+<input type="radio"
+       name="platform">
+
+<div class="option__content">
+
+<img src="windows.png"
+     alt="Web"
+     class="option__img">
+
+<span>Web</span>
+
+</div>
+
+</label>
+
+<label class="option">
+
+<input type="radio"
+       name="platform">
+
+<div class="option__content">
+
+<img src="andoid.png"
+     alt="Android"
+     class="option__img">
+
+<span>Android</span>
+
+</div>
+
+</label>
+
+<label class="option">
+
+<input type="radio"
+       name="platform">
+
+<div class="option__content">
+
+<img src="ios.png"
+     alt="iOS"
+     class="option__img">
+
+<span>iOS</span>
+
+</div>
+
+</label>
+
+</div>
+
+</section>
+
+<!-- PASO 2 -->
+
+<section class="form__step">
+
+<h3>Diseño visual</h3>
+
+<div class="options">
+
+<label class="option">
+
+<input type="radio"
+       name="design">
+
+<div class="option__content">
+
+<span>Básico</span>
+
+</div>
+
+</label>
+
+<label class="option">
+
+<input type="radio"
+       name="design">
+
+<div class="option__content">
+
+<span>Personalizado</span>
+
+</div>
+
+</label>
+
+<label class="option">
+
+<input type="radio"
+       name="design">
+
+<div class="option__content">
+
+<span>Premium</span>
+
+</div>
+
+</label>
+
+</div>
+
+</section>
+
+<!-- PASO 3 -->
+
+<section class="form__step">
+
+<h3>Funcionalidades</h3>
+
+<div class="options">
+
+<label class="option">
+
+<input type="checkbox">
+
+<div class="option__content">
+
+<span>Login</span>
+
+</div>
+
+</label>
+
+<label class="option">
+
+<input type="checkbox">
+
+<div class="option__content">
+
+<span>Pagos</span>
+
+</div>
+
+</label>
+
+<label class="option">
+
+<input type="checkbox">
+
+<div class="option__content">
+
+<span>Chat</span>
+
+</div>
+
+</label>
+
+<label class="option">
+
+<input type="checkbox">
+
+<div class="option__content">
+
+<span>Panel Admin</span>
+
+</div>
+
+</label>
+
+</div>
+
+</section>
+
+<!-- PASO 4 -->
+
+<section class="form__step">
+
+<h3>Backend e Integraciones</h3>
+
+<div class="toggle-group">
+
+<div class="toggle-item">
+
+<span>Base de datos propia</span>
+
+<label class="switch">
+
+<input type="checkbox">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="toggle-item">
+
+<span>APIs externas</span>
+
+<label class="switch">
+
+<input type="checkbox">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BOTONES -->
+
+<div class="wizard-buttons">
+
+<a href="index.html"
+   class="btn">
+   Atrás
+</a>
+
+<a href="results.html"
+   class="btn">
+   Siguiente
+</a>
+
+</div>
+
+</form>
+
+</main>
+
+</body>
+</html>
